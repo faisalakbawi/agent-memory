@@ -1,0 +1,215 @@
+{
+ "full": {
+  "variant": "full",
+  "probes": [
+   {
+    "q": "Where does the user live?",
+    "expect": "Turin",
+    "got": "user lives in Turin",
+    "ok": true,
+    "note": "corrected fact: newest must win"
+   },
+   {
+    "q": "Who is the user's manager?",
+    "expect": "Sara",
+    "got": "user manager is Sara",
+    "ok": true,
+    "note": "stable fact"
+   },
+   {
+    "q": "What is the user allergic to?",
+    "expect": "peanuts",
+    "got": "user is allergic to peanuts",
+    "ok": true,
+    "note": "stable fact"
+   },
+   {
+    "q": "What is the user's email?",
+    "expect": "demo@example.com",
+    "got": "user email is demo@example.com",
+    "ok": true,
+    "note": "stable fact"
+   },
+   {
+    "q": "What does the user do for work?",
+    "expect": "backend engineer",
+    "got": "user works as backend engineer",
+    "ok": true,
+    "note": "role"
+   },
+   {
+    "q": "What coffee does the user like?",
+    "expect": "pour-over",
+    "got": "user likes pour-over coffee these days",
+    "ok": true,
+    "note": "newest preference"
+   }
+  ],
+  "passed": 6,
+  "total": 6,
+  "accuracy": 1.0,
+  "consolidation": {
+   "key_merged": 0,
+   "dups_merged": 0
+  }
+ },
+ "no_consolidation": {
+  "variant": "no_consolidation",
+  "probes": [
+   {
+    "q": "Where does the user live?",
+    "expect": "Turin",
+    "got": "user lives in Turin",
+    "ok": true,
+    "note": "corrected fact: newest must win"
+   },
+   {
+    "q": "Who is the user's manager?",
+    "expect": "Sara",
+    "got": "user manager is Sara",
+    "ok": true,
+    "note": "stable fact"
+   },
+   {
+    "q": "What is the user allergic to?",
+    "expect": "peanuts",
+    "got": "user is allergic to peanuts",
+    "ok": true,
+    "note": "stable fact"
+   },
+   {
+    "q": "What is the user's email?",
+    "expect": "demo@example.com",
+    "got": "user email is demo@example.com",
+    "ok": true,
+    "note": "stable fact"
+   },
+   {
+    "q": "What does the user do for work?",
+    "expect": "backend engineer",
+    "got": "user works as backend engineer",
+    "ok": true,
+    "note": "role"
+   },
+   {
+    "q": "What coffee does the user like?",
+    "expect": "pour-over",
+    "got": "user likes pour-over coffee these days",
+    "ok": true,
+    "note": "newest preference"
+   }
+  ],
+  "passed": 6,
+  "total": 6,
+  "accuracy": 1.0,
+  "consolidation": null
+ },
+ "recency_only": {
+  "variant": "recency_only",
+  "probes": [
+   {
+    "q": "Where does the user live?",
+    "expect": "Turin",
+    "got": "user lives in Turin",
+    "ok": true,
+    "note": "corrected fact: newest must win"
+   },
+   {
+    "q": "Who is the user's manager?",
+    "expect": "Sara",
+    "got": "user lives in Turin",
+    "ok": false,
+    "note": "stable fact"
+   },
+   {
+    "q": "What is the user allergic to?",
+    "expect": "peanuts",
+    "got": "user lives in Turin",
+    "ok": false,
+    "note": "stable fact"
+   },
+   {
+    "q": "What is the user's email?",
+    "expect": "demo@example.com",
+    "got": "user lives in Turin",
+    "ok": false,
+    "note": "stable fact"
+   },
+   {
+    "q": "What does the user do for work?",
+    "expect": "backend engineer",
+    "got": "user lives in Turin",
+    "ok": false,
+    "note": "role"
+   },
+   {
+    "q": "What coffee does the user like?",
+    "expect": "pour-over",
+    "got": "user lives in Turin",
+    "ok": false,
+    "note": "newest preference"
+   }
+  ],
+  "passed": 1,
+  "total": 6,
+  "accuracy": 0.1667,
+  "consolidation": {
+   "key_merged": 0,
+   "dups_merged": 0
+  }
+ },
+ "keyword_only": {
+  "variant": "keyword_only",
+  "probes": [
+   {
+    "q": "Where does the user live?",
+    "expect": "Turin",
+    "got": "user lives in Turin",
+    "ok": true,
+    "note": "corrected fact: newest must win"
+   },
+   {
+    "q": "Who is the user's manager?",
+    "expect": "Sara",
+    "got": "user manager is Sara",
+    "ok": true,
+    "note": "stable fact"
+   },
+   {
+    "q": "What is the user allergic to?",
+    "expect": "peanuts",
+    "got": "user is allergic to peanuts",
+    "ok": true,
+    "note": "stable fact"
+   },
+   {
+    "q": "What is the user's email?",
+    "expect": "demo@example.com",
+    "got": "user email is demo@example.com",
+    "ok": true,
+    "note": "stable fact"
+   },
+   {
+    "q": "What does the user do for work?",
+    "expect": "backend engineer",
+    "got": "user works as backend engineer",
+    "ok": true,
+    "note": "role"
+   },
+   {
+    "q": "What coffee does the user like?",
+    "expect": "pour-over",
+    "got": "user likes pour-over coffee these days",
+    "ok": true,
+    "note": "newest preference"
+   }
+  ],
+  "passed": 6,
+  "total": 6,
+  "accuracy": 1.0,
+  "consolidation": {
+   "key_merged": 0,
+   "dups_merged": 0
+  }
+ }
+}
